@@ -12,7 +12,7 @@
 
 I'm Naina, a B.Tech CSE graduate who builds full-stack web applications and explores applied AI.
 
-- 💼 **Now:** building **PayrollPro**, a payroll system for a contract-staffing company (rollout in progress)
+- 💼 **Now:** building **WageStack**, a payroll and compliance platform for a contract-staffing company (rollout in progress)
 - 🧰 **Stack:** Python · FastAPI · React · Next.js · TypeScript · Node/Express · SQL & MongoDB · Docker
 - 🤖 **Applied AI:** LLM apps grounded in user data (résumé-aware chat), document processing, machine learning
 - 🎯 **Open to:** entry-level Full-Stack, Python Backend and AI Engineer roles in India
@@ -23,7 +23,7 @@ I'm Naina, a B.Tech CSE graduate who builds full-stack web applications and expl
 
 | Project | What I built | Links |
 |---|---|---|
-| 💰 **PayrollPro** | Contract-workforce payroll: client attendance Excel / scanned-PDF import, reconciliation, PF / ESIC / PT and minimum-wage checks, effective-dated wage rules, payslips, bank file and GST invoices. FastAPI · SQLAlchemy · Jinja2 · Docker · 56 automated tests. | [Live demo](https://payrollpro-demo.onrender.com) · company code, private |
+| 💰 **WageStack** | Contract-workforce payroll and compliance: client attendance Excel / scanned-PDF import, reconciliation, PF / ESIC / PT and minimum-wage checks, projects and work orders, contractor and advance tracking, compliance calendar, payslips, salary bank files and GST invoices. FastAPI · SQLAlchemy · Jinja2 · Docker. | [Live demo](https://payrollpro-demo.onrender.com) · company code, private |
 | 🤖 **AI Career Assistant** | Career platform with resume review, career chat, voice interaction, interview preparation and learning roadmaps. | [Live](https://ai-career-assistant-1-9nbp.onrender.com) · [Code](https://github.com/Naina7120284/AI-Career-Assistant) |
 | 💼 **AI Portfolio** | Interactive portfolio where visitors can ask an AI assistant about my projects and skills. | [Live](https://ai-portfolio-6uo8.onrender.com/) · [Code](https://github.com/Naina7120284/AI-Portfolio) |
 | 🎵 **EchoBeats** | MERN music-streaming app (React/Vite front end, Node/Express back end) — team project. | [Code](https://github.com/Naina7120284/echobeats-project) |
